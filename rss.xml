@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>高建城 Hunter Gao — 文化艺术跨界实践者 × 实战型 AI 系统构建者</title>
+    <link>https://huntergao.com/</link>
+    <atom:link href="https://huntergao.com/rss.xml" rel="self" type="application/rss+xml" />
+    <description>高建城（Hunter Gao / hunter）的个人数字总部：当代文化艺术实践、跨设备多 Agent 协作、旧硬件改造、私人定制工具，以及非程序员的 AI 工程治理方法。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI_WORKSPACE 多设备多 Agent 协作体系 / AI_WORKSPACE — Multi-Device, Multi-Agent Collaboration</title>
+      <link>https://huntergao.com/#work-ai-workspace-system</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-ai-workspace-system</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>hardware</category>
+      <description>从零搭建，让所有项目在任何设备、任何 Agent 之间接续 — 从无到有搭建 AI_WORKSPACE 同步协作架构，使所有项目都能在任意设备上接着做，也能交给不同 Agent 继续推进。此后，它逐步扩展为横跨两座城市、多台主机、7 类专长智能体协同工作的个人指挥体系；跨机热备与容灾部分整理为开源项目 agent-ark。 | EN: I built AI_WORKSPACE from the ground up to synchronize work across devices and agents, allowing every project to resume on any device and continue with whichever agent takes over. It has since grown into a personal coordination system spanning two cities, multiple hosts, and seven specialized agent roles. Its hot-standby and disaster-recovery component has been released as the open-source project agent-ark.</description>
+    </item>
+    <item>
+      <title>「时光之窗」老式工业平板数字艺术窗 / Window of Time — An Industrial Tablet Reimagined as an Art Display</title>
+      <link>https://huntergao.com/#work-time-window</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-time-window</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>hardware</category>
+      <description>一块旧屏幕，重新有了晨昏与日常 — 以轻量前端和低功耗调度重做展示逻辑：清晨显示当日作息，午后进入私人音乐会，傍晚 18:00 切换为「私人美术馆」，20:00 呈现静谧电子鱼缸，22:00 自动进入静音夜间模式。装置长期稳定运行。 | EN: A lightweight front end and low-power scheduler now run the display: the day&apos;s schedule in the morning, a private concert in the afternoon, a Private Art Gallery at 18:00, a quiet digital aquarium at 20:00, and silent night mode from 22:00. It runs reliably as a permanent desktop fixture.</description>
+    </item>
+    <item>
+      <title>「墨伴」Kindle 随身无干扰书房 / Ink Companion — A Distraction-Free Kindle Library</title>
+      <link>https://huntergao.com/#work-ink-companion</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-ink-companion</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>hardware</category>
+      <description>让老电纸书重新接通个人书库，安心读完一本书 — 为旧 Kindle 设计极简的私有书房页面与离线阅读流程，减少脚本和复杂样式，让它可以方便地浏览个人藏书、离线深读并留下阅读记录。如今，它仍是随身阅读的主力。 | EN: I designed a minimal private-library interface and offline reading workflow for an older Kindle, avoiding heavy scripts and complex styling. It provides easy access to personal books, sustained offline reading, and reading notes, and remains my everyday portable reader.</description>
+    </item>
+    <item>
+      <title>经典“苹果垃圾桶”与旧设备再生计划 / The Classic Cylindrical Mac Pro and Other Machines, Back at Work</title>
+      <link>https://huntergao.com/#work-fleet-resurrection</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-fleet-resurrection</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>hardware</category>
+      <description>按每台机器的长处，重新安排工作 — 经典圆柱工作站现在承担个人音乐知识库；闲置笔电用于自动异地冷热备份；二手紧凑桌面机经双系统调优后成为研发主力；旧手机与平板接入私有网络，作为随身 AI 终端。极简 Linux 工作环境也在持续打磨。 | EN: The classic cylindrical workstation now hosts my private music knowledge library. A retired laptop handles automated off-site hot and cold backups. A compact desktop, tuned across two operating systems, serves as the main development machine. Older phones and tablets connect to the private network as portable AI terminals. A minimal Linux working environment remains under refinement.</description>
+    </item>
+    <item>
+      <title>「剧本评审系统」 / Script Evaluation System</title>
+      <link>https://huntergao.com/#work-script-review-system</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-script-review-system</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>culture</category>
+      <description>让大量来稿得到细读，也让艺术判断保留自己的尺度 — 设计并落地多维剧本评审工作台，生成包含文本脉络、核心冲突、作品潜质与风险提示的结构化初审材料，并以不同模型交叉检查遗漏和偏差。系统为评审提供可读、可复核的工作底稿，最终取舍仍由人完成。 | EN: I designed and built a multidimensional evaluation workbench that produces structured readers&apos; reports covering narrative development, central conflict, artistic promise, and potential risks. Cross-model review checks for omissions and bias. The result is an intelligible, reviewable working document, with final selection remaining in human hands.</description>
+    </item>
+    <item>
+      <title>「剧本推介系统」 / Script Pitching System</title>
+      <link>https://huntergao.com/#work-script-pitch-system</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-script-pitch-system</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>culture</category>
+      <description>为原创剧本找到准确、得体的跨语境表达 — 构建结构化剧本推介系统，梳理作品定位、戏剧张力、受众、合作切入点与制作语境，并生成面向不同对象的中英双语推介材料，帮助创作者把作品讲清楚，也方便专业合作方迅速进入讨论。 | EN: I built a structured pitching system that identifies a script&apos;s artistic position, dramatic tension, audiences, production context, and possible points of collaboration. It produces Chinese and English materials tailored to different professional readers, helping writers present their work clearly and giving potential partners a sound basis for further discussion.</description>
+    </item>
+    <item>
+      <title>「演艺项目记忆系统」 / Performing Arts Project Memory System</title>
+      <link>https://huntergao.com/#work-performing-arts-memory</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-performing-arts-memory</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>culture</category>
+      <description>让排演、制作与复盘经验留在机构里，并能被后来者追问 — 设计并落地演艺项目记忆系统，贯通项目全周期归档、关键决策记录、跨项目经验关联与自然语言检索问答。机构可以持续补充和调用这套记忆，同时保持公私资料与商业数据的隔离。 | EN: I designed and delivered a project memory system that brings together full-lifecycle archiving, records of key decisions, links between productions, and natural-language search and question answering. The institution can continue adding to and drawing on this memory while maintaining clear boundaries around private and commercial data.</description>
+    </item>
+    <item>
+      <title>双语文化内容编辑部：《偏见 The Slant》与《去哪浪？》 / Bilingual Cultural Newsroom: The Slant &amp; Where To Roam</title>
+      <link>https://huntergao.com/#work-bilingual-newsroom</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-bilingual-newsroom</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>culture</category>
+      <description>文化艺术商业观察与全球节展现场，共用一套编辑方法 — 搭建多 Agent 协同编辑部，服务文化艺术商业观察《偏见 The Slant》与全球节展雷达《去哪浪？》，贯通选题调研、事实核验、中英双语改写与国内外平台发布。 | EN: I built a multi-agent editorial workflow for The Slant (《偏见》), covering the cultural business, and Where To Roam (《去哪浪？》), tracking international arts festivals. It connects topic research, fact-checking, Chinese-English adaptation, and publication across Chinese and international channels.</description>
+    </item>
+    <item>
+      <title>程序化视觉与音画视频工坊 / Procedural Visual and Audiovisual Essay Workshop</title>
+      <link>https://huntergao.com/#work-procedural-video-studio</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-procedural-video-studio</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>culture</category>
+      <description>用代码安排构图、声音与节奏，把艺术和设计讲清楚 — 搭建程序化音画视频底座，用于美术馆作品的结构拆解、建筑与器物「看不见的设计」动画，以及经典音乐与视觉档案；同一次策划可生成横版与竖版两套成片。 | EN: I am building a procedural audiovisual foundation for structural analyses of artworks, Invisible Design animations about architecture and objects, and visual archives of classical music. One editorial plan produces both landscape and portrait versions.</description>
+    </item>
+    <item>
+      <title>一人文化公司可视化经营台 / Visual Operations Dashboard for a One-Person Cultural Studio</title>
+      <link>https://huntergao.com/#work-solo-studio-cockpit</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-solo-studio-cockpit</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>culture</category>
+      <description>作品进度、交付渠道与长期积累，放在同一张桌面上 — 设计并落地可视化经营台，以统一的状态约定追踪各条产线，把生产进度和资产积累放在同一视图中；也在此基础上探索面向文化创意团队的 AI 工作台样板。 | EN: I designed and built a visual operations dashboard that uses shared status conventions to track every production line and brings current work and accumulated assets into one view. It also informs an AI workbench concept for small creative teams.</description>
+    </item>
+    <item>
+      <title>个人股票 / 投资纪律辅助工具 / Personal Stock Research &amp; Investment Discipline Tool</title>
+      <link>https://huntergao.com/#work-investment-discipline-tool</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-investment-discipline-tool</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>wellness</category>
+      <description>在市场喧闹时，仍按自己的规则研究和复盘 — 持续打磨出一套日常使用的投资纪律辅助工具，串联观察清单、规则核对、结构化复盘与多模型反方分析。工具严格在本地运行，个人财务与持仓细节不进入云端。 | EN: Through sustained iteration, I developed a daily investment discipline tool that connects watchlists, rule checks, structured reviews, and contrary analyses from several models. It runs locally, and personal financial or holdings data is not sent to cloud services.</description>
+    </item>
+    <item>
+      <title>私人健康管理定制系统 / Bespoke Personal Health Management System</title>
+      <link>https://huntergao.com/#work-bespoke-health-tool</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-bespoke-health-tool</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>wellness</category>
+      <description>从自己的身体节律与就医过程出发，整理长期健康记录 — 亲手设计并持续迭代私人健康管理工具，包括检查记录跨周期对照、用药节律跟踪、复诊前结构化清单，以及多模型从不同医学资料视角提供的辅助梳理。个人数据仅保存在本地。 | EN: I designed and continue to refine a personal health management tool with longitudinal comparisons of test records, medication schedule tracking, structured pre-appointment question lists, and multi-model assistance in organizing background information from different medical perspectives. Personal data remains on local storage.</description>
+    </item>
+    <item>
+      <title>中西合璧居家运动跟练工具 / Home Movement Companion: Exercise Science and Traditional Practice</title>
+      <link>https://huntergao.com/#work-home-movement-coach</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-home-movement-coach</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>wellness</category>
+      <description>照顾膝盖与当日状态，让居家运动愿意天天继续 — 定制轻量移动端跟练工具，按时段和当日体感编排动作组合，界面清净，没有广告和催促，让运动成为日常里自然的停顿与转换。 | EN: I created a lightweight mobile follow-along tool that assembles routines according to time of day and how the body feels. Its quiet interface has no advertising or urgency, allowing movement to become a natural pause and transition in the day.</description>
+    </item>
+    <item>
+      <title>「断舍离 + 不消费」极简生活实验工具 / Declutter + No-Buy — A Minimalist Living Experiment</title>
+      <link>https://huntergao.com/#work-minimalist-life-lab</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-minimalist-life-lab</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>wellness</category>
+      <description>记录每天的取舍，也留下生活方式慢慢改变的过程 — 自建跨手机与电脑同步的极简生活记录工具，记下物品取舍、消费选择与观念变化，让日常片段逐步形成有条理的长期写作档案。 | EN: I built a minimalist living journal synchronized between phone and desktop. It records decisions about possessions and consumption alongside changes in thinking, gradually forming an organized archive for long-term writing.</description>
+    </item>
+    <item>
+      <title>东方传统体质与现代作息生活原型 / Traditional Chinese Constitution and Contemporary Daily Rhythm Prototype</title>
+      <link>https://huntergao.com/#work-eastern-rhythm-prototype</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-eastern-rhythm-prototype</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>wellness</category>
+      <description>把节气、体质与起居观察转成温和的日常提示 — 制作轻量概念原型，把时令节律、个人状态记录与温和的起居提示放在一起，观察这种传统生活知识能否自然进入当代日常。 | EN: I created a lightweight concept prototype combining seasonal rhythms, personal check-ins, and gentle prompts about daily routines, testing whether this traditional knowledge can find a natural place in contemporary life.</description>
+    </item>
+    <item>
+      <title>经典伴读工具（含全局语音输入） / Classic Reading Companion with System-Wide Voice Input</title>
+      <link>https://huntergao.com/#work-classic-reading-voice</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-classic-reading-voice</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>knowledge</category>
+      <description>原文、伴读与随口而来的想法，都在同一张书桌上 — 打磨出高频使用的经典伴读系统，并集成跨应用全局语音输入转写。系统清理口语重复、保留原意，将阅读批注与临时想法直接写入个人知识库，已经成为日常读写的主力工具。 | EN: I developed a frequently used classic reading companion and integrated system-wide voice transcription. The tool removes repetition from speech while preserving meaning, then writes reading annotations and passing ideas directly into the personal knowledge base. It is now a principal tool in my daily reading and writing.</description>
+    </item>
+    <item>
+      <title>私有音乐知识库 / Private Music Knowledge Library</title>
+      <link>https://huntergao.com/#work-private-music-library</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-private-music-library</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>knowledge</category>
+      <description>把唱片、版本与聆听笔记，安放在自己的工作站上 — 在复活的经典工作站上部署并持续维护私有音乐知识库，整理无损音频、作品背景与录音版本信息，也保存个人聆听线索，供不同设备安静播放与长期查阅。 | EN: I deployed and continue to maintain a private music knowledge library on the restored workstation. It brings together lossless audio, background information on works and recordings, and personal listening notes, with quiet playback and reference available across devices.</description>
+    </item>
+    <item>
+      <title>隔离式个人第二大脑与双语 Agent 记忆体系 / Private Second Brain with a Controlled Bilingual Agent Memory</title>
+      <link>https://huntergao.com/#work-second-brain-memory</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-second-brain-memory</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>knowledge</category>
+      <description>让长期积累可被自己重读，也可按边界提供给 AI — 围绕 Obsidian 与多机同步建立隔离式知识库，并设置双语 Agent 记忆发布流程。审美笔记、行业观察与工程决策按任务需要提供给不同智能体，私人内容则留在受控边界内。 | EN: I built an isolated knowledge base around Obsidian and multi-device synchronization, with a controlled publishing workflow for bilingual agent memory. Aesthetic notes, industry observations, and engineering decisions are supplied to specialized agents as needed, while private content remains within its designated boundary.</description>
+    </item>
+    <item>
+      <title>跨界艺术审美私人学院与去算法订阅聚合 / Private Cross-Disciplinary Arts Academy and Chronological Reading Hub</title>
+      <link>https://huntergao.com/#work-aesthetic-academy-rss</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-aesthetic-academy-rss</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>knowledge</category>
+      <description>把零碎时间留给艺术，也把自己选择信源的权利拿回来 — 制作内置 AI 策展导师的私人审美学院，涵盖现当代艺术、表演艺术、音乐与非遗跨界、艺术节实务；同时配套多源订阅聚合工具，集中阅读自主选择的信源。 | EN: I created a private arts academy with an AI curatorial tutor, covering modern and contemporary art, performing arts, music and intangible heritage, and festival practice. A multi-source subscription reader complements it by bringing independently chosen publications into one place.</description>
+    </item>
+    <item>
+      <title>个人效率与 AI 自动化微型工具集群 / Personal Productivity and AI Automation Micro-Tools</title>
+      <link>https://huntergao.com/#work-productivity-lab</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-productivity-lab</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>tooling</category>
+      <description>一件琐事，一个清楚的小工具 — 陆续制作多格式文档转 Markdown 工具链（MarkItDown 封装）、AI 演示文稿生成实验、多后端研究检索工具（DeerFlow 探索）、每日多邮箱摘要与人工逐条授权代发助理，以及集中打开个人工具的轻量导航页。 | EN: The suite includes a multi-format document-to-Markdown workflow built around MarkItDown, AI presentation experiments, multi-backend research retrieval using DeerFlow, a daily multi-inbox briefing and sending assistant with per-message authorization, and a lightweight launcher for personal tools.</description>
+    </item>
+    <item>
+      <title>多模型异构盲审与最简工程治理契约 / Independent Multi-Model Review and Minimal Engineering Governance</title>
+      <link>https://huntergao.com/#work-heterogeneous-review</link>
+      <guid isPermaLink="true">https://huntergao.com/#work-heterogeneous-review</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>governance</category>
+      <description>让不同模型互相挑错，让每条安全边界都能执行 — 在核心项目中让不同厂商模型分别承担总编、工程实现、双语语言审校与独立红队盲审，对关键安全与隐私边界执行零容忍复核；同时贯彻只读先探、改动留底、凭据隔离与发布前自动校验。本网站的内容生产与发布检查，也遵循这套方法。 | EN: For core projects, models from different vendors take distinct roles as lead editor, engineering implementer, bilingual language reviewer, and independent red-team reviewer, enforcing zero-tolerance verification on critical security and privacy boundaries. Supporting rules cover read-first inspection, traceable changes, credential isolation, and automated pre-release checks. This website&apos;s editorial and release workflow follows the same method.</description>
+    </item>
+  </channel>
+</rss>

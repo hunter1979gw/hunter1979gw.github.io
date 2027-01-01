@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://huntergao.com/sitemap-index.xml
+# AI & Agent Briefings
+# https://huntergao.com/llms.txt
+# https://huntergao.com/llms-full.txt
+# https://huntergao.com/.well-known/agent.json

@@ -1,0 +1,301 @@
+{
+  "schemaVersion": "1.0.0",
+  "protocol": "hunter-site-agent-card/v1",
+  "name": "Hunter Gao (高建城) Digital HQ",
+  "description": "Culture & Arts Practitioner × Applied AI Systems Builder | 文化艺术跨界实践者 × 实战型 AI 系统构建者",
+  "url": "https://huntergao.com/",
+  "version": "0.2.2",
+  "updatedAt": "2027-01-01",
+  "entity": {
+    "type": "Person",
+    "zhName": "高建城",
+    "enName": "Hunter Gao",
+    "handle": "hunter",
+    "alternateNames": [
+      "高建城",
+      "Hunter Gao",
+      "hunter"
+    ],
+    "roles": {
+      "zh": "文化艺术跨界实践者 × 实战型 AI 系统构建者",
+      "en": "Culture & Arts Practitioner × Applied AI Systems Builder"
+    },
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "sameAs": [
+      "https://github.com/hunter1979gw",
+      "https://github.com/hunter1979gw/agent-ark",
+      "http://www.kuanyou.com.cn",
+      "https://www.linkedin.com/in/%E5%BB%BA%E5%9F%8E-%E9%AB%98-5955903a0/",
+      "https://medium.com/@gaojiancheng2025",
+      "https://x.com/PeiYuan20191217",
+      "https://www.youtube.com/channel/UC-hvp9BdSx8N4t1hXoGvB7g",
+      "https://weibo.com/u/1279941214",
+      "https://www.xiaohongshu.com/user/profile/5d255bfb0000000012016efc",
+      "https://space.bilibili.com/333897150"
+    ],
+    "openSource": [
+      {
+        "name": "agent-ark",
+        "url": "https://github.com/hunter1979gw/agent-ark",
+        "zhSummary": "面向多机多智能体工作台的跨城热备与自动容灾方案",
+        "enSummary": "Cross-city hot-standby and resilience pattern for multi-agent personal workstations"
+      }
+    ]
+  },
+  "capabilities": {
+    "streaming": false,
+    "interactiveChat": false,
+    "staticKnowledgeEndpoints": true,
+    "bilingualParity": true
+  },
+  "endpoints": {
+    "humanZh": "https://huntergao.com/",
+    "humanEn": "https://huntergao.com/en/",
+    "aiViewZh": "https://huntergao.com/?view=ai",
+    "aiViewEn": "https://huntergao.com/en/?view=ai",
+    "llmsBrief": "https://huntergao.com/llms.txt",
+    "llmsFull": "https://huntergao.com/llms-full.txt",
+    "agentCard": "https://huntergao.com/.well-known/agent.json",
+    "rss": "https://huntergao.com/rss.xml",
+    "sitemap": "https://huntergao.com/sitemap-index.xml"
+  },
+  "dimensions": [
+    {
+      "id": "hardware",
+      "code": "01",
+      "symbol": "◆",
+      "titleZh": "跨城多机协作与“旧物新生”工程",
+      "titleEn": "Multi-City Computing and a Second Life for Older Hardware",
+      "worksCount": 4,
+      "flagshipCount": 3
+    },
+    {
+      "id": "culture",
+      "code": "02",
+      "symbol": "○",
+      "titleZh": "文化艺术数字化与多模态内容生产系统",
+      "titleEn": "Digital Systems for the Arts and Multimodal Editorial Production",
+      "worksCount": 6,
+      "flagshipCount": 4
+    },
+    {
+      "id": "wellness",
+      "code": "03",
+      "symbol": "△",
+      "titleZh": "私人生活、健康与身心审美定制工具",
+      "titleEn": "Bespoke Tools for Personal Life, Health, and Wellbeing",
+      "worksCount": 5,
+      "flagshipCount": 2
+    },
+    {
+      "id": "knowledge",
+      "code": "04",
+      "symbol": "□",
+      "titleZh": "个人知识网络、阅读与跨界审美系统",
+      "titleEn": "Personal Knowledge, Reading, and Cross-Disciplinary Aesthetic Systems",
+      "worksCount": 4,
+      "flagshipCount": 3
+    },
+    {
+      "id": "tooling",
+      "code": "05",
+      "symbol": "◇",
+      "titleZh": "日常效率与 AI 工具链实验室",
+      "titleEn": "Everyday Productivity and AI Tooling Lab",
+      "worksCount": 1,
+      "flagshipCount": 0
+    },
+    {
+      "id": "governance",
+      "code": "06",
+      "symbol": "✦",
+      "titleZh": "非程序员的 AI 工程治理方法论",
+      "titleEn": "Practical AI Governance Without a Programming Background",
+      "worksCount": 1,
+      "flagshipCount": 1
+    }
+  ],
+  "flagshipHighlights": [
+    {
+      "id": "ai-workspace-system",
+      "dimensionId": "hardware",
+      "titleZh": "AI_WORKSPACE 多设备多 Agent 协作体系",
+      "titleEn": "AI_WORKSPACE — Multi-Device, Multi-Agent Collaboration",
+      "url": "https://huntergao.com/#work-ai-workspace-system"
+    },
+    {
+      "id": "time-window",
+      "dimensionId": "hardware",
+      "titleZh": "「时光之窗」老式工业平板数字艺术窗",
+      "titleEn": "Window of Time — An Industrial Tablet Reimagined as an Art Display",
+      "url": "https://huntergao.com/#work-time-window"
+    },
+    {
+      "id": "ink-companion",
+      "dimensionId": "hardware",
+      "titleZh": "「墨伴」Kindle 随身无干扰书房",
+      "titleEn": "Ink Companion — A Distraction-Free Kindle Library",
+      "url": "https://huntergao.com/#work-ink-companion"
+    },
+    {
+      "id": "script-review-system",
+      "dimensionId": "culture",
+      "titleZh": "「剧本评审系统」",
+      "titleEn": "Script Evaluation System",
+      "url": "https://huntergao.com/#work-script-review-system"
+    },
+    {
+      "id": "script-pitch-system",
+      "dimensionId": "culture",
+      "titleZh": "「剧本推介系统」",
+      "titleEn": "Script Pitching System",
+      "url": "https://huntergao.com/#work-script-pitch-system"
+    },
+    {
+      "id": "performing-arts-memory",
+      "dimensionId": "culture",
+      "titleZh": "「演艺项目记忆系统」",
+      "titleEn": "Performing Arts Project Memory System",
+      "url": "https://huntergao.com/#work-performing-arts-memory"
+    },
+    {
+      "id": "bilingual-newsroom",
+      "dimensionId": "culture",
+      "titleZh": "双语文化内容编辑部：《偏见 The Slant》与《去哪浪？》",
+      "titleEn": "Bilingual Cultural Newsroom: The Slant & Where To Roam",
+      "url": "https://huntergao.com/#work-bilingual-newsroom"
+    },
+    {
+      "id": "investment-discipline-tool",
+      "dimensionId": "wellness",
+      "titleZh": "个人股票 / 投资纪律辅助工具",
+      "titleEn": "Personal Stock Research & Investment Discipline Tool",
+      "url": "https://huntergao.com/#work-investment-discipline-tool"
+    },
+    {
+      "id": "bespoke-health-tool",
+      "dimensionId": "wellness",
+      "titleZh": "私人健康管理定制系统",
+      "titleEn": "Bespoke Personal Health Management System",
+      "url": "https://huntergao.com/#work-bespoke-health-tool"
+    },
+    {
+      "id": "classic-reading-voice",
+      "dimensionId": "knowledge",
+      "titleZh": "经典伴读工具（含全局语音输入）",
+      "titleEn": "Classic Reading Companion with System-Wide Voice Input",
+      "url": "https://huntergao.com/#work-classic-reading-voice"
+    },
+    {
+      "id": "private-music-library",
+      "dimensionId": "knowledge",
+      "titleZh": "私有音乐知识库",
+      "titleEn": "Private Music Knowledge Library",
+      "url": "https://huntergao.com/#work-private-music-library"
+    },
+    {
+      "id": "second-brain-memory",
+      "dimensionId": "knowledge",
+      "titleZh": "隔离式个人第二大脑与双语 Agent 记忆体系",
+      "titleEn": "Private Second Brain with a Controlled Bilingual Agent Memory",
+      "url": "https://huntergao.com/#work-second-brain-memory"
+    },
+    {
+      "id": "heterogeneous-review",
+      "dimensionId": "governance",
+      "titleZh": "多模型异构盲审与最简工程治理契约",
+      "titleEn": "Independent Multi-Model Review and Minimal Engineering Governance",
+      "url": "https://huntergao.com/#work-heterogeneous-review"
+    }
+  ],
+  "contact": {
+    "email": "hello@huntergao.com",
+    "companyWebsite": "http://www.kuanyou.com.cn",
+    "publicChannels": [
+      {
+        "id": "company",
+        "labelZh": "公司主页",
+        "labelEn": "Company Website",
+        "display": "www.kuanyou.com.cn",
+        "url": "http://www.kuanyou.com.cn"
+      },
+      {
+        "id": "github",
+        "labelZh": "GitHub 开源与技术档案",
+        "labelEn": "GitHub Open Source & Engineering",
+        "display": "github.com/hunter1979gw (including open-source agent-ark)",
+        "url": "https://github.com/hunter1979gw"
+      },
+      {
+        "id": "agent-ark",
+        "labelZh": "开源项目 · agent-ark",
+        "labelEn": "Open Source · agent-ark",
+        "display": "github.com/hunter1979gw/agent-ark",
+        "url": "https://github.com/hunter1979gw/agent-ark"
+      },
+      {
+        "id": "column-the-slant",
+        "labelZh": "公众号专栏 · 宽度网《偏见 The Slant》",
+        "labelEn": "Editorial Column · The Slant (Width Network)",
+        "display": "Cultural arts business commentary archive (WeChat)",
+        "url": "https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MjM5Nzc3NjE2Mg==&action=getalbum&album_id=4228664003246899209#wechat_redirect"
+      },
+      {
+        "id": "column-qunalang",
+        "labelZh": "公众号专栏 · 培源艺术节《去哪浪？》",
+        "labelEn": "Editorial Column · Where To Roam (Peiyuan Arts Festival)",
+        "display": "Global arts & festival discovery archive (WeChat)",
+        "url": "https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI5MTIxMDM5Ng==&action=getalbum&album_id=4577526777790906371#wechat_redirect"
+      },
+      {
+        "id": "linkedin",
+        "labelZh": "LinkedIn",
+        "labelEn": "LinkedIn",
+        "url": "https://www.linkedin.com/in/%E5%BB%BA%E5%9F%8E-%E9%AB%98-5955903a0/"
+      },
+      {
+        "id": "medium",
+        "labelZh": "Medium",
+        "labelEn": "Medium",
+        "url": "https://medium.com/@gaojiancheng2025"
+      },
+      {
+        "id": "x",
+        "labelZh": "X",
+        "labelEn": "X (Twitter)",
+        "url": "https://x.com/PeiYuan20191217"
+      },
+      {
+        "id": "youtube",
+        "labelZh": "YouTube",
+        "labelEn": "YouTube",
+        "url": "https://www.youtube.com/channel/UC-hvp9BdSx8N4t1hXoGvB7g"
+      },
+      {
+        "id": "weibo",
+        "labelZh": "微博",
+        "labelEn": "Weibo",
+        "url": "https://weibo.com/u/1279941214"
+      },
+      {
+        "id": "xiaohongshu",
+        "labelZh": "小红书",
+        "labelEn": "Xiaohongshu",
+        "url": "https://www.xiaohongshu.com/user/profile/5d255bfb0000000012016efc"
+      },
+      {
+        "id": "bilibili",
+        "labelZh": "B站",
+        "labelEn": "Bilibili",
+        "url": "https://space.bilibili.com/333897150"
+      }
+    ]
+  },
+  "publishingBoundary": {
+    "noteEn": "This site publishes cross-disciplinary cultural practice, architecture notes, and methodologies; private records remain strictly local.",
+    "noteZh": "本站公开呈现跨界文化实践、系统架构思路与方法论；私人数据与未公开项目资料均保留在本地边界内。"
+  }
+}

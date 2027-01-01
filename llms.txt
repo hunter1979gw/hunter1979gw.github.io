@@ -1,0 +1,74 @@
+# 高建城 / Hunter Gao (hunter)
+
+> 文化艺术跨界实践者 × 实战型 AI 系统构建者 | Culture & Arts Practitioner × Applied AI Systems Builder
+
+## Canonical Identity
+- Chinese Name: 高建城
+- English Name: Hunter Gao
+- Short Handle: hunter
+- Languages: zh-CN (https://huntergao.com/), en (https://huntergao.com/en/)
+- Updated: 2027-01-01
+
+## Executive Summary (ZH)
+我从当代文化艺术策划、演艺项目与文化空间运营走来，原本没有编程背景。过去 18 个多月，我从零搭建 AI_WORKSPACE，让所有项目都能跨设备、跨 Agent 接续；也为剧本评审、剧本推介与演艺项目记忆分别做了系统，并把投资纪律、经典伴读、私有音乐库和私人健康管理等日常需要，一件件做成真正在用的工具。
+
+## Executive Summary (EN)
+My background is in contemporary arts programming, performing arts, and cultural space operations, rather than programming. Over the past 18+ months, I have built AI_WORKSPACE from the ground up so that every project can move between devices and AI agents without losing its working context. I have also developed dedicated systems for script evaluation, script pitching, and performing arts project memory, alongside tools I use every day for investment discipline, close reading, a private music library, and personal health management.
+
+## Six Capability Dimensions
+- 01 ◆ 跨城多机协作与“旧物新生”工程 / Multi-City Computing and a Second Life for Older Hardware: AI_WORKSPACE began with a specific requirement: a project must retain its working context when it moves to another device or another AI agent. The same practical outlook guides my work with older hardware—understand what a machine still does well, then give it a useful place in everyday life.
+- 02 ○ 文化艺术数字化与多模态内容生产系统 / Digital Systems for the Arts and Multimodal Editorial Production: Years of work in contemporary arts programming, international festivals, performing arts, and cultural spaces have shown me where creative teams lose time and knowledge. My systems for script evaluation, script pitching, performing arts project memory, and editorial production each address one of those pressure points.
+- 03 △ 私人生活、健康与身心审美定制工具 / Bespoke Tools for Personal Life, Health, and Wellbeing: Mass-market software serves a broad average; a personal tool can respond to one person's physical rhythms, investment discipline, and daily habits. AI makes this kind of tailoring practical, offering a better answer to needs that once meant settling for an imperfect fit.
+- 04 □ 个人知识网络、阅读与跨界审美系统 / Personal Knowledge, Reading, and Cross-Disciplinary Aesthetic Systems: Close reading, spoken ideas, recordings, and exhibition visits should not disappear into unrelated silos. Kept with care and connected over time, they support lifelong learning and give AI the context it needs when context is genuinely useful.
+- 05 ◇ 日常效率与 AI 工具链实验室 / Everyday Productivity and AI Tooling Lab: A repetitive chore deserves a small, purpose-built tool. The feature list can be short, but the steps must be clear: routine preparation goes to the machine, while decisions and external consequences remain with a person.
+- 06 ✦ 非程序员的 AI 工程治理方法论 / Practical AI Governance Without a Programming Background: Working without a programming background makes explicit questions especially important: who executes, who reviews, what may be published, and what must stay local. My approach rests on these working constraints; its value lies in dependable outcomes rather than elaborate process.
+
+## Flagship Architecture, Industry Systems & Mature Daily-Drivers
+- ★ [AI_WORKSPACE 多设备多 Agent 协作体系 / AI_WORKSPACE — Multi-Device, Multi-Agent Collaboration](https://huntergao.com/#work-ai-workspace-system): Built from scratch so every project can continue on any device, with any AI agent
+- ★ [「时光之窗」老式工业平板数字艺术窗 / Window of Time — An Industrial Tablet Reimagined as an Art Display](https://huntergao.com/#work-time-window): An old screen returns to the rhythms of morning, evening, and everyday life
+- ★ [「墨伴」Kindle 随身无干扰书房 / Ink Companion — A Distraction-Free Kindle Library](https://huntergao.com/#work-ink-companion): Reconnecting an older e-reader to a personal library and uninterrupted reading
+- ★ [「剧本评审系统」 / Script Evaluation System](https://huntergao.com/#work-script-review-system): Giving high-volume submissions a careful reading while preserving artistic judgment
+- ★ [「剧本推介系统」 / Script Pitching System](https://huntergao.com/#work-script-pitch-system): Finding accurate, audience-specific language for original scripts across cultural contexts
+- ★ [「演艺项目记忆系统」 / Performing Arts Project Memory System](https://huntergao.com/#work-performing-arts-memory): Keeping rehearsal, production, and retrospective knowledge available to the teams that come next
+- ★ [双语文化内容编辑部：《偏见 The Slant》与《去哪浪？》 / Bilingual Cultural Newsroom: The Slant & Where To Roam](https://huntergao.com/#work-bilingual-newsroom): Cultural business commentary and international festival coverage, supported by one editorial method
+- ★ [个人股票 / 投资纪律辅助工具 / Personal Stock Research & Investment Discipline Tool](https://huntergao.com/#work-investment-discipline-tool): Keeping research and review aligned with personal rules when markets become noisy
+- ★ [私人健康管理定制系统 / Bespoke Personal Health Management System](https://huntergao.com/#work-bespoke-health-tool): Organizing long-term health records around one person's rhythms and medical appointments
+- ★ [经典伴读工具（含全局语音输入） / Classic Reading Companion with System-Wide Voice Input](https://huntergao.com/#work-classic-reading-voice): Primary text, reading guidance, and passing thoughts gathered at one desk
+- ★ [私有音乐知识库 / Private Music Knowledge Library](https://huntergao.com/#work-private-music-library): Keeping recordings, performances, and listening notes on a restored workstation
+- ★ [隔离式个人第二大脑与双语 Agent 记忆体系 / Private Second Brain with a Controlled Bilingual Agent Memory](https://huntergao.com/#work-second-brain-memory): Making long-term knowledge available for personal rereading and bounded AI use
+- ★ [多模型异构盲审与最简工程治理契约 / Independent Multi-Model Review and Minimal Engineering Governance](https://huntergao.com/#work-heterogeneous-review): Different models check one another's work, and every safety boundary has an enforceable rule
+
+## Ongoing Practice & Explorations
+- ◦ [经典“苹果垃圾桶”与旧设备再生计划 / The Classic Cylindrical Mac Pro and Other Machines, Back at Work](https://huntergao.com/#work-fleet-resurrection): Assigning each computer a role that suits its remaining strengths
+- ◦ [程序化视觉与音画视频工坊 / Procedural Visual and Audiovisual Essay Workshop](https://huntergao.com/#work-procedural-video-studio): Using code to compose images, sound, and pacing in close studies of art and design
+- ◦ [一人文化公司可视化经营台 / Visual Operations Dashboard for a One-Person Cultural Studio](https://huntergao.com/#work-solo-studio-cockpit): Production status, delivery channels, and long-term assets on one working surface
+- ◦ [中西合璧居家运动跟练工具 / Home Movement Companion: Exercise Science and Traditional Practice](https://huntergao.com/#work-home-movement-coach): Responsive to knee care and daily condition, and varied enough to continue
+- ◦ [「断舍离 + 不消费」极简生活实验工具 / Declutter + No-Buy — A Minimalist Living Experiment](https://huntergao.com/#work-minimalist-life-lab): Recording everyday choices and the gradual reshaping of a way of life
+- ◦ [东方传统体质与现代作息生活原型 / Traditional Chinese Constitution and Contemporary Daily Rhythm Prototype](https://huntergao.com/#work-eastern-rhythm-prototype): Translating seasonal rhythms, constitution, and everyday observation into gentle prompts
+- ◦ [跨界艺术审美私人学院与去算法订阅聚合 / Private Cross-Disciplinary Arts Academy and Chronological Reading Hub](https://huntergao.com/#work-aesthetic-academy-rss): Giving spare minutes to art and retaining the choice of what to read
+- ◦ [个人效率与 AI 自动化微型工具集群 / Personal Productivity and AI Automation Micro-Tools](https://huntergao.com/#work-productivity-lab): One recurring chore, one small and legible tool
+
+## Machine-Readable Endpoints
+- [Full Bilingual Archive (/llms-full.txt)](https://huntergao.com/llms-full.txt): Complete bilingual case dossiers
+- [Agent Card (/.well-known/agent.json)](https://huntergao.com/.well-known/agent.json): Structured entity & capability JSON manifest
+- [RSS Feed (/rss.xml)](https://huntergao.com/rss.xml): Bilingual practice updates
+- [Sitemap (/sitemap-index.xml)](https://huntergao.com/sitemap-index.xml): Canonical URL index
+
+## Contact & Public Profiles
+- Email: hello@huntergao.com
+- Company Website: http://www.kuanyou.com.cn
+- GitHub Open Source & Engineering: https://github.com/hunter1979gw
+- Open Source · agent-ark: https://github.com/hunter1979gw/agent-ark
+- Editorial Column · The Slant (Width Network): https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MjM5Nzc3NjE2Mg==&action=getalbum&album_id=4228664003246899209#wechat_redirect
+- Editorial Column · Where To Roam (Peiyuan Arts Festival): https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI5MTIxMDM5Ng==&action=getalbum&album_id=4577526777790906371#wechat_redirect
+- LinkedIn: https://www.linkedin.com/in/%E5%BB%BA%E5%9F%8E-%E9%AB%98-5955903a0/
+- Medium: https://medium.com/@gaojiancheng2025
+- X (Twitter): https://x.com/PeiYuan20191217
+- YouTube: https://www.youtube.com/channel/UC-hvp9BdSx8N4t1hXoGvB7g
+- Weibo: https://weibo.com/u/1279941214
+- Xiaohongshu: https://www.xiaohongshu.com/user/profile/5d255bfb0000000012016efc
+- Bilibili: https://space.bilibili.com/333897150
+
+## Publishing Boundary
+This site publishes cross-disciplinary cultural practice, architecture notes, and methodologies; private records remain strictly local.
+本站公开呈现跨界文化实践、系统架构思路与方法论；私人数据与未公开项目资料均保留在本地边界内。

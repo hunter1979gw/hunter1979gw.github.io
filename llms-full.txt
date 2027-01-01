@@ -1,0 +1,411 @@
+# 高建城 / Hunter Gao (hunter) — Full Bilingual Digital HQ Dossier
+
+- Canonical Home (ZH): https://huntergao.com/
+- Canonical Home (EN): https://huntergao.com/en/
+- Agent Manifest: https://huntergao.com/.well-known/agent.json
+- Version: 0.2.2 (2027-01-01)
+- Role (ZH): 文化艺术跨界实践者 × 实战型 AI 系统构建者
+- Role (EN): Culture & Arts Practitioner × Applied AI Systems Builder
+
+---
+
+## 1. Identity & Worldview
+
+### 中文简介
+我从当代文化艺术策划、演艺项目与文化空间运营走来，原本没有编程背景。过去 18 个多月，我从零搭建 AI_WORKSPACE，让所有项目都能跨设备、跨 Agent 接续；也为剧本评审、剧本推介与演艺项目记忆分别做了系统，并把投资纪律、经典伴读、私有音乐库和私人健康管理等日常需要，一件件做成真正在用的工具。
+
+我多年从事当代文化艺术策划、国际节展、城市艺术季与商业文化空间运营。过去一年半，这些关于内容、空间与人的经验，逐渐进入我亲手搭建的 AI 系统。
+
+好的数字系统像一座布置得当的展厅：人在其中感到安静、清楚，很少意识到背后复杂的承重结构。文化艺术机构若想推进切实可行的 AI 应用，同行若想交流多 Agent 协作、内容生产或私人工具定制，我都愿意认真谈谈，也期待长期的合作与往来。
+
+### English Profile
+My background is in contemporary arts programming, performing arts, and cultural space operations, rather than programming. Over the past 18+ months, I have built AI_WORKSPACE from the ground up so that every project can move between devices and AI agents without losing its working context. I have also developed dedicated systems for script evaluation, script pitching, and performing arts project memory, alongside tools I use every day for investment discipline, close reading, a private music library, and personal health management.
+
+I have worked for many years in contemporary arts programming, international festivals, citywide art seasons, and commercial cultural spaces. Over the past eighteen months, that knowledge of content, space, and people has found its way into the AI systems I build.
+
+A good digital system resembles a well-composed exhibition: calm and intelligible to the visitor, with its structural complexity quietly doing its work in the background. I welcome serious conversations with cultural institutions pursuing practical AI applications, and with peers interested in multi-agent collaboration, editorial production, or bespoke personal tools. I value working relationships that develop over time.
+
+### Thinking Pillars / 思考方法论
+#### I. 旧器物，也有下一段光阴 / Another Chapter for Old Objects
+- ZH: 一台老工业平板，可以随晨昏换上课表、画作与鱼缸；一部旧 Kindle，可以重新接通私有书库，只留阅读；闲置笔电与工作站，也能分别承担容灾和音乐档案。我所做的，是看清每件器物尚存的长处，再替它安排一个恰当的位置。
+- EN: An aging industrial tablet can move through a daily schedule, artworks, and an aquarium as the hours pass. An old Kindle can reconnect to a private library and return to reading alone. Retired laptops and workstations can take on backup and music archive duties. The work begins by seeing what each object still does well, then finding its proper place.
+
+#### II. 为一个具体的人做软件 / Software for One Particular Person
+- ZH: 面向大众的软件，很难照顾到一个人的身体节律、阅读习惯和生活方式。AI 让私人软件重新变得可行：健康管理、居家运动、极简生活与审美训练，都可以从自己的日常出发，慢慢磨成合手的工具。
+- EN: Software made for a mass audience rarely accounts for one person's physical rhythms, reading habits, or way of living. AI makes personal software practical again: health management, movement at home, minimalist living, and aesthetic study can each begin with everyday experience and gradually become a well-fitting tool.
+
+#### III. 非程序员，也能建立工程秩序 / Engineering Discipline Without a Programming Background
+- ZH: 关键工作由不同厂商的模型分别承担构想、执行、语言审校与独立盲审，私人数据与公开内容严格隔离。问题拆得清楚，责任分得明白，结果留有记录；没有编程背景，也可以建成可靠、可审计、能长期维护的数字基础设施。
+- EN: For critical work, models from different vendors take separate roles in concept development, implementation, language review, and independent blind review. Private data and public material remain physically separate. Clear problem definition, assigned responsibilities, and documented outcomes make reliable, auditable, maintainable digital infrastructure possible without a programming background.
+
+---
+
+## 2. Six-Dimension Practice Archive (Bilingual Full Record)
+
+### 01 ◆ 跨城多机协作与“旧物新生”工程 / Multi-City Computing and a Second Life for Older Hardware
+- Philosophy (ZH): 先解决一个具体问题：项目到了另一台设备、交给另一个 Agent，仍要接得上。AI_WORKSPACE 由此而来。同样的思路也用在旧硬件上：看清它还能做什么，再为它安排一个恰当的日常角色。
+- Philosophy (EN): AI_WORKSPACE began with a specific requirement: a project must retain its working context when it moves to another device or another AI agent. The same practical outlook guides my work with older hardware—understand what a machine still does well, then give it a useful place in everyday life.
+
+#### AI_WORKSPACE 多设备多 Agent 协作体系 | AI_WORKSPACE — Multi-Device, Multi-Agent Collaboration
+- Maturity Tier: ★ 核心代表工程 / ★ Principal Engineering Project
+- Dimension: 01 跨机协同与旧物新生 (hardware) | Craft: 核心架构工程 · 开源容灾 / Core Systems Engineering · Open-Source Resilience
+- Anchor URLs: https://huntergao.com/#work-ai-workspace-system | https://huntergao.com/en/#work-ai-workspace-system
+- 真实痛点 (ZH): 在跨城市、多电脑与移动终端之间工作时，项目上下文很容易断在路上。多家厂商、不同专长的 AI 同时参与同一项目，还会带来状态不一致、文件覆盖与单点故障。
+- 思考方式 (ZH): 把个人 AI 协作当作一套分布式工作区来设计：设备可以更换，模型可以选择，项目的工作状态、交接规则与异地备份则必须有一致约定。
+- AI 落地形态 (ZH): 从无到有搭建 AI_WORKSPACE 同步协作架构，使所有项目都能在任意设备上接着做，也能交给不同 Agent 继续推进。此后，它逐步扩展为横跨两座城市、多台主机、7 类专长智能体协同工作的个人指挥体系；跨机热备与容灾部分整理为开源项目 agent-ark。
+- 策展笔记 (ZH): 这是 18 个多月实战中最重要的一项工程。它把分散的 AI 对话变成了有连续工作记忆、可以随时接力和恢复的项目现场，也是后续许多作品共同的基础。
+- 能力映射 (ZH): 分布式工作区从零设计 / 设备与模型解耦 / 多 Agent 协作与 agent-ark 容灾
+- Real Friction (EN): Working across cities, computers, and mobile devices readily fragments project context. When specialized agents from different vendors contribute to the same project, inconsistent state, overwritten files, and single points of failure become additional risks.
+- Approach (EN): I approached personal AI collaboration as a distributed workspace. Devices can change and model choices can remain open, but project state, handoff conventions, and off-site backup need consistent rules.
+- Applied AI Form (EN): I built AI_WORKSPACE from the ground up to synchronize work across devices and agents, allowing every project to resume on any device and continue with whichever agent takes over. It has since grown into a personal coordination system spanning two cities, multiple hosts, and seven specialized agent roles. Its hot-standby and disaster-recovery component has been released as the open-source project agent-ark.
+- Curatorial Note (EN): This is the central engineering achievement of my eighteen-plus months of hands-on work. AI_WORKSPACE turns isolated chat sessions into a continuous working environment that can be handed off and recovered. Many of the projects below now depend on it.
+- Capability Map (EN): Distributed Workspace Design from Scratch / Independence from Device and Model Vendor / Multi-Agent Coordination and agent-ark Resilience
+
+#### 「时光之窗」老式工业平板数字艺术窗 | Window of Time — An Industrial Tablet Reimagined as an Art Display
+- Maturity Tier: ★ 成熟常驻主力 / ★ Established Daily Tool
+- Dimension: 01 跨机协同与旧物新生 (hardware) | Craft: 旧物改造 · 桌面艺术装置 / Hardware Reuse · Desktop Art Object
+- Anchor URLs: https://huntergao.com/#work-time-window | https://huntergao.com/en/#work-time-window
+- 真实痛点 (ZH): 老工业平板跑不动现代应用，却仍有完好的屏幕与机身。直接丢弃可惜，留在桌上又缺少一个真正安静、不索取注意力的用途。
+- 思考方式 (ZH): 不再要求它做一台全能电脑，只让它成为书桌旁的一件数字器物。内容随一天的时间缓缓更换，屏幕有自己的作息，人也因此感到时间。
+- AI 落地形态 (ZH): 以轻量前端和低功耗调度重做展示逻辑：清晨显示当日作息，午后进入私人音乐会，傍晚 18:00 切换为「私人美术馆」，20:00 呈现静谧电子鱼缸，22:00 自动进入静音夜间模式。装置长期稳定运行。
+- 策展笔记 (ZH): 旧屏没有变成新设备，却有了新的性情。克制的内容、准确的时刻和稳定的运行，足以让一件被闲置的器物重新进入生活。
+- 能力映射 (ZH): 旧硬件的策展式改造 / 轻量低功耗实现 / 日常视觉与时间编排
+- Real Friction (EN): An aging industrial tablet could no longer handle current applications, but its screen and housing remained sound. Discarding it felt wasteful, while the desk lacked a quiet object that could mark time without demanding attention.
+- Approach (EN): I stopped asking it to be a general-purpose computer and treated it as a digital object beside the desk. Its display changes gently throughout the day, following its own daily rhythm and making the passage of time visible.
+- Applied AI Form (EN): A lightweight front end and low-power scheduler now run the display: the day's schedule in the morning, a private concert in the afternoon, a Private Art Gallery at 18:00, a quiet digital aquarium at 20:00, and silent night mode from 22:00. It runs reliably as a permanent desktop fixture.
+- Curatorial Note (EN): The old screen has not become a new device; it has acquired a distinct character. Restrained imagery, well-chosen transitions, and dependable operation have brought an idle object back into daily life.
+- Capability Map (EN): Curatorial Reuse of Older Hardware / Lightweight, Low-Power Implementation / Visual and Temporal Composition for Daily Life
+
+#### 「墨伴」Kindle 随身无干扰书房 | Ink Companion — A Distraction-Free Kindle Library
+- Maturity Tier: ★ 成熟常驻主力 / ★ Established Daily Tool
+- Dimension: 01 跨机协同与旧物新生 (hardware) | Craft: 阅读器改造 · 私有书房 / E-Reader Reuse · Private Library
+- Anchor URLs: https://huntergao.com/#work-ink-companion | https://huntergao.com/en/#work-ink-companion
+- 真实痛点 (ZH): 老电纸书的书城与同步服务逐渐退场，传书也不方便；改用手机或平板阅读，又常被消息、信息和算法推荐带走。
+- 思考方式 (ZH): 电子墨水屏最可贵的是安静。保留这一点，把书籍入口收回个人书库，同时尊重旧设备原厂浏览器有限的渲染能力。
+- AI 落地形态 (ZH): 为旧 Kindle 设计极简的私有书房页面与离线阅读流程，减少脚本和复杂样式，让它可以方便地浏览个人藏书、离线深读并留下阅读记录。如今，它仍是随身阅读的主力。
+- 策展笔记 (ZH): 修好一块只用于读书的黑白屏幕，也是在日常里为自己保留一段不被打断的时间。
+- 能力映射 (ZH): 老旧浏览器兼容 / 个人书库自主管理 / 专注阅读体验设计
+- Real Friction (EN): Older e-readers gradually lose store and synchronization support, and transferring books becomes cumbersome. Reading on a phone or tablet instead brings interruptions from messages, feeds, and recommendations.
+- Approach (EN): The great virtue of e-ink is its stillness. I wanted to preserve that quality, return the book collection to a personal library, and work within the limited rendering capabilities of the original Kindle browser.
+- Applied AI Form (EN): I designed a minimal private-library interface and offline reading workflow for an older Kindle, avoiding heavy scripts and complex styling. It provides easy access to personal books, sustained offline reading, and reading notes, and remains my everyday portable reader.
+- Curatorial Note (EN): Restoring a monochrome screen devoted to reading also protects stretches of time in which nothing else is asking for my attention.
+- Capability Map (EN): Legacy Browser Compatibility / Independently Managed Personal Library / Focused Reading Experience
+
+#### 经典“苹果垃圾桶”与旧设备再生计划 | The Classic Cylindrical Mac Pro and Other Machines, Back at Work
+- Maturity Tier: ◦ 持续演进实践 / ◦ Ongoing Development
+- Dimension: 01 跨机协同与旧物新生 (hardware) | Craft: 旧硬件系统编排 / Older Hardware Systems Planning
+- Anchor URLs: https://huntergao.com/#work-fleet-resurrection | https://huntergao.com/en/#work-fleet-resurrection
+- 真实痛点 (ZH): 经典工作站、老笔记本、二手紧凑主机和闲置移动设备各自沉睡，尚可使用的算力与存储也被拆散在不同角落。
+- 思考方式 (ZH): 先弄清每台机器擅长什么，再分配单一而明确的任务。设备不必全能，组合起来却能成为可靠、节省的个人基础设施。
+- AI 落地形态 (ZH): 经典圆柱工作站现在承担个人音乐知识库；闲置笔电用于自动异地冷热备份；二手紧凑桌面机经双系统调优后成为研发主力；旧手机与平板接入私有网络，作为随身 AI 终端。极简 Linux 工作环境也在持续打磨。
+- 策展笔记 (ZH): 这组实践关心的不是设备新旧，而是物尽其用。清楚的分工，往往比一次昂贵升级更能改善每天的工作。
+- 能力映射 (ZH): 跨平台系统调优 / 旧设备角色分配 / 低成本可靠基础设施
+- Real Friction (EN): A classic workstation, retired laptops, a second-hand compact desktop, and unused mobile devices were sitting idle, leaving useful computing and storage capacity scattered and unavailable.
+- Approach (EN): I began with what each machine could still do well, then gave it one clear responsibility. No device needs to do everything; together, they form a capable and economical personal infrastructure.
+- Applied AI Form (EN): The classic cylindrical workstation now hosts my private music knowledge library. A retired laptop handles automated off-site hot and cold backups. A compact desktop, tuned across two operating systems, serves as the main development machine. Older phones and tablets connect to the private network as portable AI terminals. A minimal Linux working environment remains under refinement.
+- Curatorial Note (EN): This work is less concerned with the age of a device than with using it fully. Thoughtful allocation of roles often improves daily work more than an expensive upgrade.
+- Capability Map (EN): Cross-Platform Systems Tuning / Role-Based Use of Older Hardware / Reliable Infrastructure on a Modest Budget
+
+### 02 ○ 文化艺术数字化与多模态内容生产系统 / Digital Systems for the Arts and Multimodal Editorial Production
+- Philosophy (ZH): 多年当代文化艺术策划、国际节展、演艺项目与文化空间工作，让我看见创作之外那些反复消耗人的环节。剧本评审、剧本推介、演艺项目记忆与内容生产系统，都从这些地方入手。
+- Philosophy (EN): Years of work in contemporary arts programming, international festivals, performing arts, and cultural spaces have shown me where creative teams lose time and knowledge. My systems for script evaluation, script pitching, performing arts project memory, and editorial production each address one of those pressure points.
+
+#### 「剧本评审系统」 | Script Evaluation System
+- Maturity Tier: ★ 行业核心代表作 / ★ Flagship Industry System
+- Dimension: 02 文化演艺与内容生产 (culture) | Craft: 文化演艺核心业务系统 / Core Performing Arts Evaluation System
+- Anchor URLs: https://huntergao.com/#work-script-review-system | https://huntergao.com/en/#work-script-review-system
+- 真实痛点 (ZH): 剧本与创意项目集中征集时，评审要面对大量文本。阅读疲劳、评委尺度不一，都可能让有潜力的作品在初筛中被错过，尤其是不符合常见范式的那一类。
+- 思考方式 (ZH): 把剧目策划与节展评审中的经验整理为可讨论的维度：叙事、剧作结构、戏剧冲突、舞台实现与当代语境。AI 负责密集初读、文本拆解和不同视角的对照，评委把精力留给审美判断与终审。分数只提供线索，不能代替判断。
+- AI 落地形态 (ZH): 设计并落地多维剧本评审工作台，生成包含文本脉络、核心冲突、作品潜质与风险提示的结构化初审材料，并以不同模型交叉检查遗漏和偏差。系统为评审提供可读、可复核的工作底稿，最终取舍仍由人完成。
+- 策展笔记 (ZH): 做过剧本与现场工作，才知道评审系统应在何处给出证据，在何处留出余地。尤其要留意那些一时难以归类、却真正有锋芒的作品。
+- 能力映射 (ZH): 隐性评审经验结构化 / 多维剧本评估框架 / 人机协同评审流程
+- Real Friction (EN): During open calls and concentrated submission periods, readers and selection panels face large volumes of scripts. Fatigue and inconsistent criteria can bury promising work in the first round, especially writing that does not fit familiar conventions.
+- Approach (EN): I translated experience in performing arts programming and festival assessment into explicit, discussable criteria: narrative, dramaturgical structure, dramatic conflict, stage viability, and contemporary resonance. AI handles intensive first readings, textual analysis, and alternative interpretations, leaving assessors with more time for artistic judgment and final selection. Scores can indicate where to look; they cannot make the decision.
+- Applied AI Form (EN): I designed and built a multidimensional evaluation workbench that produces structured readers' reports covering narrative development, central conflict, artistic promise, and potential risks. Cross-model review checks for omissions and bias. The result is an intelligible, reviewable working document, with final selection remaining in human hands.
+- Curatorial Note (EN): Experience with scripts and live production shows where an evaluation system needs evidence and where it needs room for doubt. Work that resists easy categorization may be precisely where the most original artistic voice appears.
+- Capability Map (EN): Structuring Tacit Assessment Expertise / Multidimensional Script Evaluation / Human-Led Review Workflows
+
+#### 「剧本推介系统」 | Script Pitching System
+- Maturity Tier: ★ 行业核心代表作 / ★ Flagship Industry System
+- Dimension: 02 文化演艺与内容生产 (culture) | Craft: 文化演艺核心业务系统 / Core Performing Arts Pitching System
+- Anchor URLs: https://huntergao.com/#work-script-pitch-system | https://huntergao.com/en/#work-script-pitch-system
+- 真实痛点 (ZH): 作者熟悉自己的作品，却未必熟悉制作方、场馆、媒体或国际合作方阅读项目的方式。好剧本常因介绍失焦而停在第一步，跨语言推介又要重新梳理一遍。
+- 思考方式 (ZH): 借鉴国际艺术节、项目创投与联合制作的推介方法，先弄清对方关心什么，再选择作品的叙事入口。面向不同合作方调整重点，但保留作品自身的艺术气质，不做浮夸包装。
+- AI 落地形态 (ZH): 构建结构化剧本推介系统，梳理作品定位、戏剧张力、受众、合作切入点与制作语境，并生成面向不同对象的中英双语推介材料，帮助创作者把作品讲清楚，也方便专业合作方迅速进入讨论。
+- 策展笔记 (ZH): 推介的分寸，在于准确而不喧哗。它要替创作者打开一次有质量的谈话，让合适的人看见作品真正值得合作的地方。
+- 能力映射 (ZH): 剧本价值提炼 / 面向不同合作方的策展叙事 / 中英双语项目推介
+- Real Friction (EN): Writers know their own work intimately, but not necessarily how producers, venues, journalists, or international partners assess a project. Strong scripts can stall because their introduction lacks focus, while a second language requires the entire case to be rethought.
+- Approach (EN): I drew on the pitching practices of international arts festivals, project markets, and co-production meetings: understand the reader's priorities, then choose the most revealing way into the work. The emphasis changes for each potential partner without distorting the work's artistic character or inflating its claims.
+- Applied AI Form (EN): I built a structured pitching system that identifies a script's artistic position, dramatic tension, audiences, production context, and possible points of collaboration. It produces Chinese and English materials tailored to different professional readers, helping writers present their work clearly and giving potential partners a sound basis for further discussion.
+- Curatorial Note (EN): Good pitching is precise and appropriately measured. It opens a substantive conversation on the writer's behalf, allowing the right collaborators to see why the work merits their attention.
+- Capability Map (EN): Artistic Positioning for Scripts / Curatorial Framing for Different Professional Readers / Bilingual Project Pitching
+
+#### 「演艺项目记忆系统」 | Performing Arts Project Memory System
+- Maturity Tier: ★ 行业核心代表作 / ★ Flagship Industry System
+- Dimension: 02 文化演艺与内容生产 (culture) | Craft: 文化演艺核心业务系统 / Core Performing Arts Institutional Memory System
+- Anchor URLs: https://huntergao.com/#work-performing-arts-memory | https://huntergao.com/en/#work-performing-arts-memory
+- 真实痛点 (ZH): 演艺项目周期长，主创与执行团队不断流动。演出或艺术季结束后，排演经验、场地条件、合作经过与创作决策散在文档和个人记忆里，下一届团队往往只能重新摸索。
+- 思考方式 (ZH): 把每次制作视为机构历史的一部分，按时间、创作脉络、制作事项和复盘内容建立关联。资料不但要存下来，还要让后来的团队与 AI 能按具体问题找到前因后果。
+- AI 落地形态 (ZH): 设计并落地演艺项目记忆系统，贯通项目全周期归档、关键决策记录、跨项目经验关联与自然语言检索问答。机构可以持续补充和调用这套记忆，同时保持公私资料与商业数据的隔离。
+- 策展笔记 (ZH): 演出会落幕，团队会散去。项目记忆系统保存的不只是文件，还有当时为什么那样决定、走过哪些弯路，以及下一次可以从哪里接着做。
+- 能力映射 (ZH): 机构记忆架构 / 长周期演艺项目复盘 / 组织知识持续积累
+- Real Friction (EN): Performing arts projects run over long periods while creative and production teams change. Once a production or festival edition ends, rehearsal lessons, venue conditions, working relationships, and artistic decisions remain scattered across documents and individual recollections. The next team often has to reconstruct the same knowledge.
+- Approach (EN): Each production should remain part of an institution's connected history, organized by chronology, artistic lineage, production requirements, and retrospective findings. The archive must do more than store files: later teams and AI assistants need to retrieve the reasons behind past decisions in response to specific questions.
+- Applied AI Form (EN): I designed and delivered a project memory system that brings together full-lifecycle archiving, records of key decisions, links between productions, and natural-language search and question answering. The institution can continue adding to and drawing on this memory while maintaining clear boundaries around private and commercial data.
+- Curatorial Note (EN): A production closes and its team disperses. A project memory system preserves not only the files, but also why decisions were made, which approaches failed, and where the next team can begin.
+- Capability Map (EN): Institutional Memory Architecture / Retrospectives for Long-Running Productions / Durable Organizational Knowledge
+
+#### 双语文化内容编辑部：《偏见 The Slant》与《去哪浪？》 | Bilingual Cultural Newsroom: The Slant & Where To Roam
+- Maturity Tier: ★ 成熟常驻主力 / ★ Established Daily Tool
+- Dimension: 02 文化演艺与内容生产 (culture) | Craft: 多 Agent 协同编辑部 / Multi-Agent Editorial Workflow
+- Anchor URLs: https://huntergao.com/#work-bilingual-newsroom | https://huntergao.com/en/#work-bilingual-newsroom
+- 真实痛点 (ZH): 持续做文化观察和全球节展追踪，需要大量调研、翻译、事实核查与平台改写。单靠人工，很难兼顾观点、事实与稳定的双语更新。
+- 思考方式 (ZH): 把主编对选题、角度和证据的要求写进编辑流程。不同模型分别协助资料搜集、初稿、语言改写和独立审校，观点与最终采用权仍属于编辑。
+- AI 落地形态 (ZH): 搭建多 Agent 协同编辑部，服务文化艺术商业观察《偏见 The Slant》与全球节展雷达《去哪浪？》，贯通选题调研、事实核验、中英双语改写与国内外平台发布。
+- 策展笔记 (ZH): 观点来自多年在行业里的观察，AI 帮我处理查找、核对和改写。省下的时间，可以重新回到现场、作品和真正值得讨论的问题上。
+- 能力映射 (ZH): 文化选题与编辑判断 / 多 Agent 事实审校 / 中英双语跨平台发布
+- Real Friction (EN): Sustained cultural commentary and international festival coverage require extensive research, translation, fact-checking, and adaptation for different publications. Manual work alone makes it difficult to maintain a consistent point of view, factual care, and a regular bilingual publishing rhythm.
+- Approach (EN): I made editorial expectations about subject choice, angle, and evidence explicit in the workflow. Different models assist with research, drafting, language adaptation, and independent review, while the argument and final publication decision remain editorial responsibilities.
+- Applied AI Form (EN): I built a multi-agent editorial workflow for The Slant (《偏见》), covering the cultural business, and Where To Roam (《去哪浪？》), tracking international arts festivals. It connects topic research, fact-checking, Chinese-English adaptation, and publication across Chinese and international channels.
+- Curatorial Note (EN): The point of view comes from years of observing the cultural sector. AI helps with searching, checking, and adaptation, returning time to the work itself: performances, exhibitions, and questions worth sustained attention.
+- Capability Map (EN): Cultural Editorial Direction / Multi-Agent Fact and Language Review / Bilingual Publishing Across Channels
+
+#### 程序化视觉与音画视频工坊 | Procedural Visual and Audiovisual Essay Workshop
+- Maturity Tier: ◦ 持续演进实践 / ◦ Ongoing Development
+- Dimension: 02 文化演艺与内容生产 (culture) | Craft: 程序化视觉与音画 / Procedural Visual and Audiovisual Practice
+- Anchor URLs: https://huntergao.com/#work-procedural-video-studio | https://huntergao.com/en/#work-procedural-video-studio
+- 真实痛点 (ZH): 常见 AI 视频模板难以控制字体、构图和节奏，也无法准确拆解画作的层次、建筑的比例或器物的结构。生成得快，不等于表达得清楚。
+- 思考方式 (ZH): 借用展览图录的版式与建筑图纸的标注方法，把构图、留白、字幕、停顿和声画关系写成明确规则，让每一帧服务于作品分析。
+- AI 落地形态 (ZH): 搭建程序化音画视频底座，用于美术馆作品的结构拆解、建筑与器物「看不见的设计」动画，以及经典音乐与视觉档案；同一次策划可生成横版与竖版两套成片。
+- 策展笔记 (ZH): 我希望留下的不是一支用完即弃的视频，而是一套以后仍能修改、扩展的视觉方法。
+- 能力映射 (ZH): 策展式视觉叙事 / 代码驱动动态图形 / 横竖画幅同源制作
+- Real Friction (EN): Standard AI video templates offer limited control over typography, composition, and pacing, and cannot accurately explain the layers of a painting, the proportions of a building, or the construction of an object. Fast generation does not guarantee clear communication.
+- Approach (EN): I borrow from exhibition catalogue layouts and architectural annotation, specifying composition, negative space, captions, pauses, and sound-image relationships as rules. Each frame serves the analysis of the work.
+- Applied AI Form (EN): I am building a procedural audiovisual foundation for structural analyses of artworks, Invisible Design animations about architecture and objects, and visual archives of classical music. One editorial plan produces both landscape and portrait versions.
+- Curatorial Note (EN): The aim is a visual method that can be revised and extended over time, rather than a single video discarded after publication.
+- Capability Map (EN): Curatorial Visual Storytelling / Code-Driven Motion Graphics / Landscape and Portrait Output from One Source
+
+#### 一人文化公司可视化经营台 | Visual Operations Dashboard for a One-Person Cultural Studio
+- Maturity Tier: ◦ 持续演进实践 / ◦ Ongoing Development
+- Dimension: 02 文化演艺与内容生产 (culture) | Craft: 独立工作室经营工具 / Independent Studio Operations Tool
+- Anchor URLs: https://huntergao.com/#work-solo-studio-cockpit | https://huntergao.com/en/#work-solo-studio-cockpit
+- 真实痛点 (ZH): 几条内容产线和创意实验同时推进时，企业看板的字段太繁重，零散备忘录又看不见全局。忙碌一周之后，很难回答作品到了哪里、留下了什么。
+- 思考方式 (ZH): 按独立创作者和小型文化机构的工作节奏做减法，只保留作品状态、交付渠道、可复用资产与简要复盘，让界面服务于手边的事。
+- AI 落地形态 (ZH): 设计并落地可视化经营台，以统一的状态约定追踪各条产线，把生产进度和资产积累放在同一视图中；也在此基础上探索面向文化创意团队的 AI 工作台样板。
+- 策展笔记 (ZH): 它来自多年文化项目统筹中的制片人视角：知道此刻最该推进什么，也知道哪些工作会在以后继续有用。
+- 能力映射 (ZH): 独立工作室经营梳理 / 信息可视化与状态约定 / 文创团队工作台设计
+- Real Friction (EN): When several editorial pipelines and creative experiments run concurrently, enterprise project boards demand too much administration, while scattered notes obscure the whole picture. At the end of a busy week, it can be difficult to say what progressed and what was retained for future use.
+- Approach (EN): I reduced the dashboard to the working rhythm of an independent creator or small cultural organization: project status, delivery channels, reusable assets, and brief reviews. The interface serves the work rather than becoming another task.
+- Applied AI Form (EN): I designed and built a visual operations dashboard that uses shared status conventions to track every production line and brings current work and accumulated assets into one view. It also informs an AI workbench concept for small creative teams.
+- Curatorial Note (EN): The dashboard draws on a producer's view of a cultural project: know what needs to move now, and recognize which parts of today's work will remain useful later.
+- Capability Map (EN): Independent Studio Operations / Information Design and Shared Status Conventions / Workbench Design for Creative Teams
+
+### 03 △ 私人生活、健康与身心审美定制工具 / Bespoke Tools for Personal Life, Health, and Wellbeing
+- Philosophy (ZH): 通用软件服务的是大多数人，私人工具可以从一个人的身体节律、投资纪律和生活习惯出发。AI 让这种量体裁衣变得可行，也让许多过去只能将就的日常需要有了自己的解法。
+- Philosophy (EN): Mass-market software serves a broad average; a personal tool can respond to one person's physical rhythms, investment discipline, and daily habits. AI makes this kind of tailoring practical, offering a better answer to needs that once meant settling for an imperfect fit.
+
+#### 个人股票 / 投资纪律辅助工具 | Personal Stock Research & Investment Discipline Tool
+- Maturity Tier: ★ 成熟常驻主力 / ★ Established Daily Tool
+- Dimension: 03 私人生活与健康定制 (wellness) | Craft: 个人标杆工具 · 本地私密 / Benchmark Personal Tool · Private and Local
+- Anchor URLs: https://huntergao.com/#work-investment-discipline-tool | https://huntergao.com/en/#work-investment-discipline-tool
+- 真实痛点 (ZH): 中长线投资并不缺少信息，难的是应付盘中噪音、情绪波动和临时起意。行情软件不断提醒价格变化，也容易把人带回频繁盯盘和冲动操作。
+- 思考方式 (ZH): 把纪律放进工具，而不只交给意志力。个人研究框架、买入与退出检查、反方证据和定期复盘都有固定位置，做决定之前先走完自己的流程。
+- AI 落地形态 (ZH): 持续打磨出一套日常使用的投资纪律辅助工具，串联观察清单、规则核对、结构化复盘与多模型反方分析。工具严格在本地运行，个人财务与持仓细节不进入云端。
+- 策展笔记 (ZH): 这是我私人工具中日常使用很深的一件。它不提供热点答案，只帮助我在市场最热闹的时候，仍然看清自己的依据和边界。
+- 能力映射 (ZH): 决策规则工具化 / 减少情绪干扰的交互 / 本地隐私优先架构
+- Real Friction (EN): Long-horizon investing offers no shortage of information. The difficulty lies in intraday noise, emotional swings, and impulsive departures from established rules. Market apps foreground price movements and alerts, which can draw the user back into constant monitoring.
+- Approach (EN): I put discipline into the tool instead of relying on willpower alone. My research framework, entry and exit checks, contrary evidence, and periodic reviews all have fixed places. Before making a decision, I work through the process I set in advance.
+- Applied AI Form (EN): Through sustained iteration, I developed a daily investment discipline tool that connects watchlists, rule checks, structured reviews, and contrary analyses from several models. It runs locally, and personal financial or holdings data is not sent to cloud services.
+- Curatorial Note (EN): This is one of my most frequently used personal tools. It does not offer the next popular trade; it helps me see my reasoning and limits clearly when the market is at its loudest.
+- Capability Map (EN): Turning Decision Rules into Software / Interaction Design that Reduces Emotional Interference / Local-First Privacy Architecture
+
+#### 私人健康管理定制系统 | Bespoke Personal Health Management System
+- Maturity Tier: ★ 成熟常驻主力 / ★ Established Daily Tool
+- Dimension: 03 私人生活与健康定制 (wellness) | Craft: 私人健康定制 · 本地私密 / Bespoke Health Tool · Private and Local
+- Anchor URLs: https://huntergao.com/#work-bespoke-health-tool | https://huntergao.com/en/#work-bespoke-health-tool
+- 真实痛点 (ZH): 通用健康应用擅长打卡，却很难处理跨周期检查记录对照、用药与剂量跟踪、复诊前问题梳理等具体需要。敏感记录交给第三方云端，也让人难以安心。
+- 思考方式 (ZH): 工具只服务一个具体的人，因此可以从真实的身体节律和就医习惯出发。数据留在本地，记录按时间组织，复诊前能把变化和想问的问题清楚整理出来。
+- AI 落地形态 (ZH): 亲手设计并持续迭代私人健康管理工具，包括检查记录跨周期对照、用药节律跟踪、复诊前结构化清单，以及多模型从不同医学资料视角提供的辅助梳理。个人数据仅保存在本地。
+- 策展笔记 (ZH): 这件工具让我看到私人软件朴素的价值：不必迎合抽象的用户画像，只要认真照顾一个人的长期需要。
+- 能力映射 (ZH): 私人需求的产品化 / 本地隐私优先架构 / 敏感场景的人机协作设计
+- Real Friction (EN): General health apps handle daily check-ins well, but are less suited to comparing test records over time, tracking medication schedules and dosages, or preparing questions for a follow-up appointment. Entrusting sensitive records to third-party cloud services is another source of concern.
+- Approach (EN): A tool built for one person can begin with that person's physical rhythms and appointment routines. Data stays local, records follow a timeline, and changes and questions can be organized clearly before a follow-up visit.
+- Applied AI Form (EN): I designed and continue to refine a personal health management tool with longitudinal comparisons of test records, medication schedule tracking, structured pre-appointment question lists, and multi-model assistance in organizing background information from different medical perspectives. Personal data remains on local storage.
+- Curatorial Note (EN): This tool shows the straightforward value of personal software: it does not need to suit an abstract market segment, only to support one person's long-term needs with care.
+- Capability Map (EN): Product Design from Individual Needs / Local-First Privacy Architecture / Human-AI Collaboration in Sensitive Contexts
+
+#### 中西合璧居家运动跟练工具 | Home Movement Companion: Exercise Science and Traditional Practice
+- Maturity Tier: ◦ 持续演进实践 / ◦ Ongoing Development
+- Dimension: 03 私人生活与健康定制 (wellness) | Craft: 轻量移动应用 / Lightweight Mobile Application
+- Anchor URLs: https://huntergao.com/#work-home-movement-coach | https://huntergao.com/en/#work-home-movement-coach
+- 真实痛点 (ZH): 大众健身视频常有较强的动作冲击，未必顾及关节保护；重复的课程和打卡机制也容易让运动变成负担。
+- 思考方式 (ZH): 结合个人护膝需要、居家空间和每日状态，把现代运动科学中的肌群平衡与传统养生动作放在一套温和的练习里。
+- AI 落地形态 (ZH): 定制轻量移动端跟练工具，按时段和当日体感编排动作组合，界面清净，没有广告和催促，让运动成为日常里自然的停顿与转换。
+- 策展笔记 (ZH): 好的跟练工具不靠红点催促。动作合适、步骤简单、今天愿意再来一次，就已经足够。
+- 能力映射 (ZH): 移动端轻交互 / 个人运动习惯设计 / 现代训练与传统功法结合
+- Real Friction (EN): Mainstream workout videos often involve high-impact movements without enough attention to joint protection. Repetitive classes and streak mechanics can also turn movement into another obligation.
+- Approach (EN): I combined modern exercise science and balanced muscle training with traditional Chinese restorative movement, taking account of personal knee care, available space at home, and changes in daily condition.
+- Applied AI Form (EN): I created a lightweight mobile follow-along tool that assembles routines according to time of day and how the body feels. Its quiet interface has no advertising or urgency, allowing movement to become a natural pause and transition in the day.
+- Curatorial Note (EN): A good follow-along tool does not rely on badges or reminders. Suitable movements, simple steps, and a willingness to return tomorrow are enough.
+- Capability Map (EN): Lightweight Mobile Interaction / Personal Movement Habit Design / Exercise Science and Traditional Movement Practice
+
+#### 「断舍离 + 不消费」极简生活实验工具 | Declutter + No-Buy — A Minimalist Living Experiment
+- Maturity Tier: ◦ 持续演进实践 / ◦ Ongoing Development
+- Dimension: 03 私人生活与健康定制 (wellness) | Craft: 生活实验 · 长期写作 / Living Experiment · Long-Form Writing
+- Anchor URLs: https://huntergao.com/#work-minimalist-life-lab | https://huntergao.com/en/#work-minimalist-life-lab
+- 真实痛点 (ZH): 精简物品和克制消费若只凭一时热情，很快会被日常惯性冲淡。普通记账或笔记工具，又难以同时容纳每日取舍、阶段反思与长期书写。
+- 思考方式 (ZH): 把这场生活实验当作持续的自我观察：手机和电脑随手可记，记录彼此连通，日后可以回头阅读，也能逐渐整理成书稿。
+- AI 落地形态 (ZH): 自建跨手机与电脑同步的极简生活记录工具，记下物品取舍、消费选择与观念变化，让日常片段逐步形成有条理的长期写作档案。
+- 策展笔记 (ZH): 技术在这里做的事情很朴素：少买一点，少被催促一点，把省下的注意力还给生活。
+- 能力映射 (ZH): 生活实验的工具设计 / 跨端便捷记录 / 长期写作档案整理
+- Real Friction (EN): Initial enthusiasm for owning and buying less quickly fades into routine. Ordinary expense trackers and note apps struggle to hold daily choices, periodic reflection, and a growing body of long-form writing together.
+- Approach (EN): I treat this living experiment as continuing self-observation: entries can be made quickly on phone or computer, remain connected across devices, and can later be revisited or shaped into a manuscript.
+- Applied AI Form (EN): I built a minimalist living journal synchronized between phone and desktop. It records decisions about possessions and consumption alongside changes in thinking, gradually forming an organized archive for long-term writing.
+- Curatorial Note (EN): Technology has a modest role here: buy a little less, endure a little less prompting, and return the recovered attention to daily life.
+- Capability Map (EN): Tools for Personal Living Experiments / Easy Cross-Device Capture / Long-Term Writing Archives
+
+#### 东方传统体质与现代作息生活原型 | Traditional Chinese Constitution and Contemporary Daily Rhythm Prototype
+- Maturity Tier: ◦ 持续演进实践 / ◦ Ongoing Development
+- Dimension: 03 私人生活与健康定制 (wellness) | Craft: 生活概念原型 / Lifestyle Concept Prototype
+- Anchor URLs: https://huntergao.com/#work-eastern-rhythm-prototype | https://huntergao.com/en/#work-eastern-rhythm-prototype
+- 真实痛点 (ZH): 传统养生文献庞杂难读，现代生活指南又常给出整齐划一的建议。个人体质、四时变化与当代作息之间，缺少一种简明而不过度解释的连接。
+- 思考方式 (ZH): 不堆叠玄学名词，只提取体质观察、节气变化与饮食起居中可以日常参考的部分，用清楚、克制的交互呈现。
+- AI 落地形态 (ZH): 制作轻量概念原型，把时令节律、个人状态记录与温和的起居提示放在一起，观察这种传统生活知识能否自然进入当代日常。
+- 策展笔记 (ZH): 这项探索关心的，是古老的时间感如何不矫情、不教条地回到今天的一餐一宿。
+- 能力映射 (ZH): 传统生活知识的当代表达 / 温和的日常交互 / 概念原型快速验证
+- Real Friction (EN): Traditional Chinese wellness literature is extensive and difficult to navigate, while contemporary lifestyle guidance often offers uniform recommendations. Individual constitution, seasonal change, and modern routines lack a concise connection that does not overstate its claims.
+- Approach (EN): I avoid esoteric terminology and focus on aspects of constitution, seasonal change, diet, and rest that can inform everyday observation. The interaction should be clear, restrained, and modest in what it suggests.
+- Applied AI Form (EN): I created a lightweight concept prototype combining seasonal rhythms, personal check-ins, and gentle prompts about daily routines, testing whether this traditional knowledge can find a natural place in contemporary life.
+- Curatorial Note (EN): This exploration asks how an older attentiveness to time and season can return to present-day meals and rest without affectation or dogma.
+- Capability Map (EN): Contemporary Expression of Traditional Living Knowledge / Gentle Everyday Interaction / Rapid Concept Prototyping
+
+### 04 □ 个人知识网络、阅读与跨界审美系统 / Personal Knowledge, Reading, and Cross-Disciplinary Aesthetic Systems
+- Philosophy (ZH): 经典阅读、随口说出的想法、听过的唱片、看过的展览，不该散落在彼此无关的角落。把它们有条理地留下来，既供养自己的长期学习，也让 AI 在需要时理解来龙去脉。
+- Philosophy (EN): Close reading, spoken ideas, recordings, and exhibition visits should not disappear into unrelated silos. Kept with care and connected over time, they support lifelong learning and give AI the context it needs when context is genuinely useful.
+
+#### 经典伴读工具（含全局语音输入） | Classic Reading Companion with System-Wide Voice Input
+- Maturity Tier: ★ 成熟常驻主力 / ★ Established Daily Tool
+- Dimension: 04 知识网络与跨界审美 (knowledge) | Craft: 个人标杆工具 · 阅读与语音 / Benchmark Personal Tool · Reading and Voice
+- Anchor URLs: https://huntergao.com/#work-classic-reading-voice | https://huntergao.com/en/#work-classic-reading-voice
+- 真实痛点 (ZH): 读经典时频繁切出查典故，容易打断思路；读书、散步或观展时冒出的想法，也常因打开笔记和输入太慢而消失。
+- 思考方式 (ZH): 让深读与说话记录彼此相邻：原文安静展开，伴读释义随用随取；在任何应用中按一个全局快捷键，就能把口述想法转成文字，存回知识库。
+- AI 落地形态 (ZH): 打磨出高频使用的经典伴读系统，并集成跨应用全局语音输入转写。系统清理口语重复、保留原意，将阅读批注与临时想法直接写入个人知识库，已经成为日常读写的主力工具。
+- 策展笔记 (ZH): 它最像一本随身的速写簿：翻开书或想到一句话时就在手边，不抢注意力，也很少需要我照顾它。
+- 能力映射 (ZH): 保护阅读连续性的交互 / 全局语音转写与笔记入库 / 经典深读工具设计
+- Real Friction (EN): Leaving a classic text to look up an allusion disrupts concentration. Thoughts that arise while reading, walking, or visiting an exhibition can disappear before a notes app opens and typing begins.
+- Approach (EN): I brought close reading and spoken capture into the same environment: the text remains quietly open, guidance is available when needed, and a system-wide hotkey turns speech into a note from any application before filing it in the knowledge base.
+- Applied AI Form (EN): I developed a frequently used classic reading companion and integrated system-wide voice transcription. The tool removes repetition from speech while preserving meaning, then writes reading annotations and passing ideas directly into the personal knowledge base. It is now a principal tool in my daily reading and writing.
+- Curatorial Note (EN): It behaves like a pocket sketchbook: there when I open a book or a sentence occurs to me, without competing for attention or requiring much care of its own.
+- Capability Map (EN): Interaction Design that Protects Reading Flow / System-Wide Voice Transcription and Note Capture / Tools for Close Reading of Classic Texts
+
+#### 私有音乐知识库 | Private Music Knowledge Library
+- Maturity Tier: ★ 成熟常驻主力 / ★ Established Daily Tool
+- Dimension: 04 知识网络与跨界审美 (knowledge) | Craft: 个人标杆工具 · 自托管媒体 / Benchmark Personal Tool · Self-Hosted Media
+- Anchor URLs: https://huntergao.com/#work-private-music-library | https://huntergao.com/en/#work-private-music-library
+- 真实痛点 (ZH): 流媒体曲目会随版权变化下架，推荐算法又容易把聆听带向相似的背景音。多年收集的古典作品、演艺配乐与不同录音版本，需要更稳定的归档方式。
+- 思考方式 (ZH): 把音乐收藏当作一座声音图书馆来整理，而非一份租来的播放清单。以复活的经典工作站为基础，按作品、演绎版本、年代和个人聆听笔记建立长期档案。
+- AI 落地形态 (ZH): 在复活的经典工作站上部署并持续维护私有音乐知识库，整理无损音频、作品背景与录音版本信息，也保存个人聆听线索，供不同设备安静播放与长期查阅。
+- 策展笔记 (ZH): 旧设备与私人审美在这里相遇。每张唱片、每个版本都有自己的位置，多年后回来，仍能顺着当年的笔记重新听一遍。
+- 能力映射 (ZH): 自托管音乐档案 / 旧工作站持续利用 / 音乐版本与聆听脉络整理
+- Real Friction (EN): Streaming catalogs change with licensing agreements, while recommendation systems can narrow listening into similar background sound. A long-held collection of classical works, stage music, and alternative recordings needs a more durable form of care.
+- Approach (EN): I treat the collection as a library of sound rather than a rented playlist. A restored classic workstation holds the archive, organized by work, performance and recording, period, and personal listening notes.
+- Applied AI Form (EN): I deployed and continue to maintain a private music knowledge library on the restored workstation. It brings together lossless audio, background information on works and recordings, and personal listening notes, with quiet playback and reference available across devices.
+- Curatorial Note (EN): Hardware reuse and personal taste meet here. Each album and recording has its place; years later, an old listening note can become the route back into the music.
+- Capability Map (EN): Self-Hosted Music Archiving / Continued Use of a Classic Workstation / Organizing Recordings and Listening Histories
+
+#### 隔离式个人第二大脑与双语 Agent 记忆体系 | Private Second Brain with a Controlled Bilingual Agent Memory
+- Maturity Tier: ★ 成熟常驻主力 / ★ Established Daily Tool
+- Dimension: 04 知识网络与跨界审美 (knowledge) | Craft: 知识与记忆架构 / Knowledge and Memory Architecture
+- Anchor URLs: https://huntergao.com/#work-second-brain-memory | https://huntergao.com/en/#work-second-brain-memory
+- 真实痛点 (ZH): 阅读笔记、项目复盘和灵感散在不同文件夹里，很难互相参照。换设备或开启新的 AI 对话时，又要重新解释一遍背景。
+- 思考方式 (ZH): 把私人积累与对外发布分成两层：个人知识可以自由生长，只有经过选择和整理的内容才进入 Agent 可读取的双语记忆。
+- AI 落地形态 (ZH): 围绕 Obsidian 与多机同步建立隔离式知识库，并设置双语 Agent 记忆发布流程。审美笔记、行业观察与工程决策按任务需要提供给不同智能体，私人内容则留在受控边界内。
+- 策展笔记 (ZH): 积累的价值不在文件夹有多厚，而在多年以后，自己和 AI 都能找到一条旧笔记，接上当时尚未完成的思考。
+- 能力映射 (ZH): 个人知识库架构 / 人机共享记忆分层 / 私域内容边界控制
+- Real Friction (EN): Reading notes, project retrospectives, and ideas become difficult to connect when spread across separate folders. A new device or AI session also requires the background to be explained all over again.
+- Approach (EN): I separated private knowledge from material prepared for external use. The personal archive can grow freely; only selected and edited material enters the bilingual memory available to AI agents.
+- Applied AI Form (EN): I built an isolated knowledge base around Obsidian and multi-device synchronization, with a controlled publishing workflow for bilingual agent memory. Aesthetic notes, industry observations, and engineering decisions are supplied to specialized agents as needed, while private content remains within its designated boundary.
+- Curatorial Note (EN): The value of an archive is not its bulk. It lies in finding an old note years later—personally or with an AI assistant—and continuing the thought that was left unfinished.
+- Capability Map (EN): Personal Knowledge Architecture / Separate Layers for Private and Agent-Readable Memory / Control of Private Content Boundaries
+
+#### 跨界艺术审美私人学院与去算法订阅聚合 | Private Cross-Disciplinary Arts Academy and Chronological Reading Hub
+- Maturity Tier: ◦ 持续演进实践 / ◦ Ongoing Development
+- Dimension: 04 知识网络与跨界审美 (knowledge) | Craft: 交互学习 · 订阅聚合 / Interactive Learning · Feed Aggregation
+- Anchor URLs: https://huntergao.com/#work-aesthetic-academy-rss | https://huntergao.com/en/#work-aesthetic-academy-rss
+- 真实痛点 (ZH): 通勤和午休很容易被信息流占满。想持续了解现当代艺术、表演艺术、音乐与非遗，又想直接追踪海内外一手来源，却缺少一个安静的入口。
+- 思考方式 (ZH): 一部分像美术馆导览，把跨界艺术学习做成短小、可以追问的课程；另一部分按透明时间线聚合订阅，让阅读顺序由时间与兴趣决定。
+- AI 落地形态 (ZH): 制作内置 AI 策展导师的私人审美学院，涵盖现当代艺术、表演艺术、音乐与非遗跨界、艺术节实务；同时配套多源订阅聚合工具，集中阅读自主选择的信源。
+- 策展笔记 (ZH): 审美需要长期耳濡目染。守住读什么、怎么看，也是在守住自己做内容与设计时的判断。
+- 能力映射 (ZH): 跨界艺术内容策展 / 交互式长期学习 / 自主订阅与信息管理
+- Real Friction (EN): Commutes and lunch breaks are easily absorbed by algorithmic feeds. Sustained study of modern and contemporary art, performance, music, and intangible cultural heritage needs a quieter entry point, as does direct reading of primary Chinese and international sources.
+- Approach (EN): One part follows the pace of a gallery guide, offering short lessons across art forms with room for questions. The other gathers subscriptions in a transparent chronological order, letting time and personal interest determine what appears next.
+- Applied AI Form (EN): I created a private arts academy with an AI curatorial tutor, covering modern and contemporary art, performing arts, music and intangible heritage, and festival practice. A multi-source subscription reader complements it by bringing independently chosen publications into one place.
+- Curatorial Note (EN): Aesthetic judgment develops through sustained exposure. Choosing what to read and how to read it also protects the judgment I bring to editorial and design work.
+- Capability Map (EN): Cross-Disciplinary Arts Curation / Interactive Lifelong Learning / Independent Subscription and Information Management
+
+### 05 ◇ 日常效率与 AI 工具链实验室 / Everyday Productivity and AI Tooling Lab
+- Philosophy (ZH): 重复而烦琐的小事，值得一个专门的小工具。功能不必多，步骤要清楚；可以自动做的交给机器，需要判断和承担的仍由人确认。
+- Philosophy (EN): A repetitive chore deserves a small, purpose-built tool. The feature list can be short, but the steps must be clear: routine preparation goes to the machine, while decisions and external consequences remain with a person.
+
+#### 个人效率与 AI 自动化微型工具集群 | Personal Productivity and AI Automation Micro-Tools
+- Maturity Tier: ◦ 持续演进实践 / ◦ Ongoing Development
+- Dimension: 05 效率与工具链实验室 (tooling) | Craft: 日常工具链实验 / Everyday Tooling Experiments
+- Anchor URLs: https://huntergao.com/#work-productivity-lab | https://huntergao.com/en/#work-productivity-lab
+- 真实痛点 (ZH): 文档格式转换、研究检索、演示文稿起草、多邮箱整理与私有服务入口分散，事情都不大，却每天切走不少专注力。
+- 思考方式 (ZH): 每件工具只处理一类问题，步骤尽量短，边界必须明确。资料准备可以自动完成，对外发送等动作则保留人工逐条确认。
+- AI 落地形态 (ZH): 陆续制作多格式文档转 Markdown 工具链（MarkItDown 封装）、AI 演示文稿生成实验、多后端研究检索工具（DeerFlow 探索）、每日多邮箱摘要与人工逐条授权代发助理，以及集中打开个人工具的轻量导航页。
+- 策展笔记 (ZH): 这些小工具让我逐渐形成一条清楚的边界：机器负责省去重复劳动，人负责判断后果。
+- 能力映射 (ZH): 日常问题拆解与原型制作 / 人工授权节点设计 / 多种工具链整合
+- Real Friction (EN): Document conversion, research retrieval, presentation drafting, inbox triage, and scattered private service links are all small tasks. Together, they take a steady toll on attention.
+- Approach (EN): Each utility handles one kind of problem in as few steps as possible, with explicit limits. Preparation can be automated; outward-facing actions such as sending a message require individual human approval.
+- Applied AI Form (EN): The suite includes a multi-format document-to-Markdown workflow built around MarkItDown, AI presentation experiments, multi-backend research retrieval using DeerFlow, a daily multi-inbox briefing and sending assistant with per-message authorization, and a lightweight launcher for personal tools.
+- Curatorial Note (EN): These small tools have clarified a working boundary: machines remove repetitive labor, while people remain responsible for judging consequences.
+- Capability Map (EN): Breaking Everyday Problems into Prototypes / Human Approval at Consequential Steps / Practical Integration of Existing Tools
+
+### 06 ✦ 非程序员的 AI 工程治理方法论 / Practical AI Governance Without a Programming Background
+- Philosophy (ZH): 没有编程背景，更需要把问题说清楚：谁在执行，谁来复核，什么可以公开，什么必须留在本地。我的工程方法由这些具体约束组成，而不是由流程的繁简来彰显专业。
+- Philosophy (EN): Working without a programming background makes explicit questions especially important: who executes, who reviews, what may be published, and what must stay local. My approach rests on these working constraints; its value lies in dependable outcomes rather than elaborate process.
+
+#### 多模型异构盲审与最简工程治理契约 | Independent Multi-Model Review and Minimal Engineering Governance
+- Maturity Tier: ★ 核心治理底座 / ★ Core Governance Method
+- Dimension: 06 AI 工程治理方法 (governance) | Craft: 工程治理方法 / Engineering Governance Method
+- Anchor URLs: https://huntergao.com/#work-heterogeneous-review | https://huntergao.com/en/#work-heterogeneous-review
+- 真实痛点 (ZH): 同一模型既写又审，容易沿着自己的疏漏继续向前。照搬重型工程流程，则会让个人和小团队把大量时间耗在维护流程上。
+- 思考方式 (ZH): 把必要约束写成短而明确的规则：不同模型分工复核，私人与公开数据物理隔离，先只读检查再动手，改动可追踪，成果要留档。
+- AI 落地形态 (ZH): 在核心项目中让不同厂商模型分别承担总编、工程实现、双语语言审校与独立红队盲审，对关键安全与隐私边界执行零容忍复核；同时贯彻只读先探、改动留底、凭据隔离与发布前自动校验。本网站的内容生产与发布检查，也遵循这套方法。
+- 策展笔记 (ZH): 我真正需要掌握的，是让问题、责任和证据都清楚可见。语法可以交给工具，最后的判断与责任仍在我这里。
+- 能力映射 (ZH): 多模型独立盲审 / 公私数据物理隔离 / 非程序员的工程统筹
+- Real Friction (EN): A model that writes and reviews the same work can carry its own omissions forward unchecked. Importing heavyweight engineering processes creates the opposite problem: individuals and small teams spend their time maintaining process rather than making progress.
+- Approach (EN): I reduced the necessary constraints to short, explicit rules: separate models perform and review the work, private and public data remain physically isolated, inspection begins in read-only mode, changes are traceable, and useful outcomes are documented.
+- Applied AI Form (EN): For core projects, models from different vendors take distinct roles as lead editor, engineering implementer, bilingual language reviewer, and independent red-team reviewer, enforcing zero-tolerance verification on critical security and privacy boundaries. Supporting rules cover read-first inspection, traceable changes, credential isolation, and automated pre-release checks. This website's editorial and release workflow follows the same method.
+- Curatorial Note (EN): My task is to keep the problem, responsibilities, and evidence visible. Tools can assist with syntax; final judgment and accountability remain with me.
+- Capability Map (EN): Independent Review Across Model Vendors / Physical Separation of Public and Private Data / Engineering Direction Without a Programming Background
+
+---
+
+## 3. Collaboration & Public Boundary
+
+- 文化机构与文化空间的 AI 顾问 / AI Advisory for Cultural Institutions and Spaces
+  - ZH: 从策展、节展与空间运营的实际工作出发，规划网站与 AI 搜索可见性、多模态内容生产、机构记忆系统，以及团队真正能沿用下去的 AI 工作流。
+  - EN: Drawing on curatorial, festival, and venue operations experience to plan websites and structured content for search and AI discovery, multimodal editorial production, institutional memory, and team workflows that hold up in daily use.
+- 个人与小型创意团队的定制系统 / Bespoke Systems for Individuals and Small Creative Teams
+  - ZH: 从生活和经营中的具体问题入手，设计轻量、重视本地隐私的专用工具、独立工作室经营台与多 Agent 协作环境。
+  - EN: Practical tools shaped around specific needs in life and work: lightweight, local-first utilities, operating dashboards for independent studios, and multi-agent work environments.
+- 跨界策展、旧物改造与国际交流 / Cross-Disciplinary Curation, Hardware Reuse, and International Exchange
+  - ZH: 与海内外文化艺术同行、策展人和独立构建者开展公开分享、行业观察合作与跨领域实验。
+  - EN: Public talks, editorial collaborations, and experimental projects with curators, arts professionals, and independent builders across cultural and national contexts.
+
+- Business Email: hello@huntergao.com
+- 公司主页 / Company Website: http://www.kuanyou.com.cn
+- GitHub 开源与技术档案 / GitHub Open Source & Engineering: https://github.com/hunter1979gw
+- 开源项目 · agent-ark / Open Source · agent-ark: https://github.com/hunter1979gw/agent-ark
+- 公众号专栏 · 宽度网《偏见 The Slant》 / Editorial Column · The Slant (Width Network): https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MjM5Nzc3NjE2Mg==&action=getalbum&album_id=4228664003246899209#wechat_redirect
+- 公众号专栏 · 培源艺术节《去哪浪？》 / Editorial Column · Where To Roam (Peiyuan Arts Festival): https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI5MTIxMDM5Ng==&action=getalbum&album_id=4577526777790906371#wechat_redirect
+- LinkedIn / LinkedIn: https://www.linkedin.com/in/%E5%BB%BA%E5%9F%8E-%E9%AB%98-5955903a0/
+- Medium / Medium: https://medium.com/@gaojiancheng2025
+- X / X (Twitter): https://x.com/PeiYuan20191217
+- YouTube / YouTube: https://www.youtube.com/channel/UC-hvp9BdSx8N4t1hXoGvB7g
+- 微博 / Weibo: https://weibo.com/u/1279941214
+- 小红书 / Xiaohongshu: https://www.xiaohongshu.com/user/profile/5d255bfb0000000012016efc
+- B站 / Bilibili: https://space.bilibili.com/333897150
+- Publishing Boundary: This site publishes cross-disciplinary cultural practice, architecture notes, and methodologies; private records remain strictly local.
